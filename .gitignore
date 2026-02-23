@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Python environment
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# Virtual environment folder
+.venv/
+
+# memory file (not needed for no-memory version)
+memory.json
+
+# IDE/project files
+.vscode/
